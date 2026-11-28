@@ -30,9 +30,9 @@ CMSBundle brings the core Advanced Web Tools CMS packages together in a single i
 
 ## A starting theme, automatically
 
-On its first run, CMSBundle preserves an existing active theme. If none is active, it activates the first enabled theme registered with ThemeEngine. WelcomeTheme is included as a dependency to provide a starting point.
+On the first visit to the homepage, CMSBundle activates the first enabled theme registered with ThemeEngine and reloads the page to display it. WelcomeTheme is included as a starting point. If a theme is already active, CMSBundle keeps it and the homepage loads normally.
 
-After activation, the public theme takes effect on the next request. You can then choose another theme through **Dashboard → Customization**.
+You can choose another theme through **Dashboard → Customization**.
 
 ## Get started
 
@@ -44,10 +44,10 @@ Requires **AWT 27.2.0 through 27.3.0** (inclusive). See the package manifest for
 
 ## First-run behavior
 
-CMSBundle records completed initialization with an `installed` file in its package directory. Once that file exists, it skips automatic theme selection on subsequent runs. If a theme is already active, it creates the marker without changing your selection. If no enabled theme is available, it leaves initialization pending and tries again on a later run.
+CMSBundle records completed initialization in `installed.php` in its package directory. If no enabled theme is available, initialization remains pending until a later homepage visit.
 
 The PHP process needs permission to create this marker in the package directory.
 
 ---
 
-**CMSBundle 1.0.4** · By **ElStefanos** · Built for **Advanced Web Tools**
+**CMSBundle 1.0.5** · By **ElStefanos** · Built for **Advanced Web Tools**
