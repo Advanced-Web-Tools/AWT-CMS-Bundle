@@ -1,6 +1,6 @@
 {
   "name": "CMSBundle",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minimum_awt_version": "27.2.0",
   "maximum_awt_version": "27.3.0",
   "author": "ElStefanos",
@@ -13,19 +13,29 @@
   "license_url": null,
   "dependencies": [
     {
+      "name": "URPC",
+      "version": ">=1.1.1",
+      "url": "https://github.com/ElStefanos/URPC/releases/download/1.1.1/URPC-1.1.1.zip"
+    },
+    {
       "name": "Dashboard",
       "version": ">=1.0.4",
       "url": "https://github.com/Advanced-Web-Tools/Dashboard/releases/download/1.0.4/Dashboard-1.0.4.zip"
     },
     {
       "name": "PackageManager",
-      "version": ">=1.1.0",
-      "url": "https://github.com/Advanced-Web-Tools/Package-Manager/releases/download/1.1.0/PackageManager-1.1.0.zip"
+      "version": ">=1.2.1",
+      "url": "https://github.com/Advanced-Web-Tools/Package-Manager/releases/download/1.2.1/PackageManager-1.2.1.zip"
     },
     {
       "name": "Quill",
-      "version": ">=1.0.2",
-      "url": "https://github.com/Advanced-Web-Tools/Quill/releases/download/1.0.2/Quill-1.0.2.zip"
+      "version": ">=1.1.1",
+      "url": "https://github.com/Advanced-Web-Tools/Quill/releases/download/1.1.1/Quill-1.1.1.zip"
+    },
+    {
+      "name": "MediaLibrary",
+      "version": ">=1.0.0",
+      "url": "https://github.com/Advanced-Web-Tools/Media-Library/releases/download/1.0.0/MediaLibrary-1.0.0.zip"
     },
     {
       "name": "QuillMediaBridge",
@@ -39,28 +49,18 @@
     },
     {
       "name": "ThemeEngine",
-      "version": ">=1.1.0",
-      "url": "https://github.com/Advanced-Web-Tools/Theme-Engine/releases/download/1.1.0/ThemeEngine-1.1.0.zip"
-    },
-    {
-      "name": "URPC",
-      "version": ">=1.0.0",
-      "url": "https://github.com/ElStefanos/URPC/releases/download/1.0.0/URPC-1.0.0.zip"
+      "version": ">=1.2.2",
+      "url": "https://github.com/Advanced-Web-Tools/Theme-Engine/releases/download/1.2.2/ThemeEngine-1.2.2.zip"
     },
     {
       "name": "QuillThemeBridge",
-      "version": ">=1.0.0",
-      "url": "https://github.com/Advanced-Web-Tools/Quill-Theme-Bridge/releases/download/1.0.0/QuillThemeBridge-1.0.0.zip"
+      "version": ">=1.2.0",
+      "url": "https://github.com/Advanced-Web-Tools/Quill-Theme-Bridge/releases/download/1.2.0/QuillThemeBridge-1.2.0.zip"
     },
     {
       "name": "SettingsManager",
       "version": ">=1.0.0",
       "url": "https://github.com/Advanced-Web-Tools/Settings-Manager/releases/download/1.0.0/SettingsManager-1.0.0.zip"
-    },
-    {
-      "name": "MediaLibrary",
-      "version": ">=1.0.0",
-      "url": "https://github.com/Advanced-Web-Tools/Media-Library/releases/download/1.0.0/MediaLibrary-1.0.0.zip"
     },
     {
       "name": "WelcomeTheme",
