@@ -50,4 +50,4 @@ The PHP process needs permission to create this marker in the package directory.
 
 ---
 
-**CMSBundle 1.0.5** · By **ElStefanos** · Built for **Advanced Web Tools**
+**CMSBundle 1.0.6** · By **ElStefanos** · Built for **Advanced Web Tools**
